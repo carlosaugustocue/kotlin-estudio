@@ -15,6 +15,27 @@ Repositorio de estudio de **Kotlin** · Universidad Alexander von Humboldt.
 | `ejercicios` | Prácticas y retos |
 | `notas` | Apuntes de clase |
 
+## Ruta de aprendizaje
+
+- [x] **00** Historia y ecosistema → [`notas/00-historia-y-ecosistema.md`](notas/00-historia-y-ecosistema.md)
+- [ ] **01** Variables, tipos básicos, `val` vs `var`, inferencia de tipos
+- [ ] **02** Operadores, strings y plantillas de texto
+- [ ] **03** Control de flujo: `if` como expresión, `when`, rangos, bucles
+- [ ] **04** Funciones: parámetros por defecto y nombrados, funciones de una sola expresión
+- [ ] **05** Null safety: `?`, `?.`, `?:`, `!!`, smart casts
+- [ ] **06** Colecciones: `List`, `Set`, `Map`, mutables vs inmutables
+- [ ] **07** Lambdas y funciones de orden superior (`map`, `filter`, `fold`)
+- [ ] **08** Clases, constructores, propiedades, visibilidad
+- [ ] **09** `data class`, `enum`, `sealed`, `object`, `companion object`
+- [ ] **10** Herencia, interfaces y clases abstractas
+- [ ] **11** Funciones de extensión y scope functions (`let`, `apply`, `run`, `also`, `with`)
+- [ ] **12** Genéricos y varianza (`in`, `out`, `reified`)
+- [ ] **13** Manejo de errores: excepciones, `Result`, `runCatching`
+- [ ] **14** Secuencias, delegados (`by lazy`, `observable`) e interoperabilidad con Java
+- [ ] **15** Coroutines: `suspend`, `launch`, `async`, `Flow`
+- [ ] **16** Gradle, testing y estructura de un proyecto real
+- [ ] **17** Ecosistema: Android/Compose, Ktor, Kotlin Multiplatform
+
 ## Cómo ejecutar
 
 ```bash
