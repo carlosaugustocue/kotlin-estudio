@@ -1,0 +1,15 @@
+# Kotlin / JVM
+*.class
+*.jar
+out/
+build/
+.gradle/
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# SO
+.DS_Store
