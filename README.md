@@ -18,7 +18,7 @@ Repositorio de estudio de **Kotlin** · Universidad Alexander von Humboldt.
 ## Ruta de aprendizaje
 
 - [x] **00** Historia y ecosistema → [`notas/00-historia-y-ecosistema.md`](notas/00-historia-y-ecosistema.md)
-- [ ] **01** Variables, tipos básicos, `val` vs `var`, inferencia de tipos
+- [x] **01** Variables, tipos básicos, `val` vs `var`, inferencia de tipos → [`notas/01-variables-y-tipos.md`](notas/01-variables-y-tipos.md)
 - [ ] **02** Operadores, strings y plantillas de texto
 - [ ] **03** Control de flujo: `if` como expresión, `when`, rangos, bucles
 - [ ] **04** Funciones: parámetros por defecto y nombrados, funciones de una sola expresión
