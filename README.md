@@ -43,8 +43,8 @@ Repositorio de estudio de **Kotlin** · Universidad Alexander von Humboldt.
 kotlinc 01-fundamentos/HolaMundo.kt -include-runtime -d hola.jar
 java -jar hola.jar
 
-# O como script
-kotlinc -script archivo.main.kts
+# O como script (sin main ni jar), con un archivo .main.kts que exista
+kotlinc -script 01-fundamentos/hola.main.kts
 ```
 
 También se puede probar código en línea en <https://play.kotlinlang.org>.
