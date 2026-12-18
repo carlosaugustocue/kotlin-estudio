@@ -19,7 +19,7 @@ Repositorio de estudio de **Kotlin** · Universidad Alexander von Humboldt.
 
 - [x] **00** Historia y ecosistema → [`notas/00-historia-y-ecosistema.md`](notas/00-historia-y-ecosistema.md)
 - [x] **01** Variables, tipos básicos, `val` vs `var`, inferencia de tipos → [`notas/01-variables-y-tipos.md`](notas/01-variables-y-tipos.md)
-- [ ] **02** Operadores, strings y plantillas de texto
+- [x] **02** Operadores, strings y plantillas de texto → [`notas/02-operadores-y-strings.md`](notas/02-operadores-y-strings.md)
 - [ ] **03** Control de flujo: `if` como expresión, `when`, rangos, bucles
 - [ ] **04** Funciones: parámetros por defecto y nombrados, funciones de una sola expresión
 - [ ] **05** Null safety: `?`, `?.`, `?:`, `!!`, smart casts
