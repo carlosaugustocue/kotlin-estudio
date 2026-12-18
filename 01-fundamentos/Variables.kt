@@ -9,7 +9,7 @@ const val NOTA_MINIMA = 3.0
 fun main() {
     seccion("1. val vs var")
     val nombre = "Carlos"        // solo lectura: no se puede reasignar
-    var semestre = 5             // mutable: se puede reasignar
+    var semestre = 6             // mutable: se puede reasignar
     semestre += 1
     // nombre = "Otro"           // ❌ error: Val cannot be reassigned
     // semestre = "seis"         // ❌ error: el tipo de una var no cambia (Int)
